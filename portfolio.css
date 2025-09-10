@@ -5,6 +5,45 @@ main {
   color: black;
   font-family: "Open Sans", sans-serif;
   font-size: 25px;
+
+  h2 {
+    margin: 20px 0 0 0;
+    border-bottom: 1px solid black;
+    border-width: 100%;
+  }
+
+  img {
+    width: 300px;
+    height: 250px;
+    margin: 0px 10px 20px 10px;
+    box-shadow: 0 3px 6px -2px black;
+  }
+
+  img.right {
+    float: right;
+  }
+
+  img.left {
+    float: left;
+  }
+}
+
+.project {
+  width: 940px;
+  color: #222;
+  margin: 2em auto;
+
+  h2 {
+    font-size: larger;
+    border-bottom: 1px solid black;
+    border-width: 100%;
+    margin: 10px 0 0 0;
+  }
+
+  p {
+    margin: 20px 10px 0 0;
+    padding: 0 15px 15px 15px;
+  }
 }
 
 @media (width<=700px) {
@@ -12,7 +51,27 @@ main {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 200px 24px 96px;
+    padding: 120px 24px 96px;
     margin: auto;
+
+    h2 {
+      text-align: center;
+    }
+
+    /* p {
+      margin: 20px 10px 0 0;
+      padding: 0 15px 15px 15px;
+    } */
+
+    img {
+      width: 100%;
+      margin: 0 0 0.5em 0;
+    }
+  }
+
+  .project {
+    width: 100%;
+    margin-top: 1em;
+    margin-bottom: 0;
   }
 }
