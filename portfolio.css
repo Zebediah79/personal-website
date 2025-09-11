@@ -4,10 +4,10 @@ main {
   box-shadow: 0 0 12px -2px black;
   color: black;
   font-family: "Open Sans", sans-serif;
-  font-size: 25px;
+  font-size: 20px;
 
   h2 {
-    margin: 20px 0 0 0;
+    margin: 0.5em 0 1em 0;
     border-bottom: 1px solid black;
     border-width: 100%;
   }
@@ -29,15 +29,15 @@ main {
 }
 
 .project {
-  width: 940px;
+  width: 100%;
   color: #222;
-  margin: 2em auto;
+  margin: auto;
+  margin-bottom: 2em;
 
-  h2 {
-    font-size: larger;
+  h3 {
+    margin: 20px 0 0 0;
     border-bottom: 1px solid black;
     border-width: 100%;
-    margin: 10px 0 0 0;
   }
 
   p {
@@ -56,15 +56,12 @@ main {
 
     h2 {
       text-align: center;
+      margin-bottom: auto;
     }
-
-    /* p {
-      margin: 20px 10px 0 0;
-      padding: 0 15px 15px 15px;
-    } */
 
     img {
       width: 100%;
+      height: auto;
       margin: 0 0 0.5em 0;
     }
   }
