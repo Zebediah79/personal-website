@@ -15,8 +15,9 @@ main {
   img {
     width: 300px;
     height: 250px;
-    margin: 0px 10px 20px 10px;
+    margin: 0px 10px 0px 10px;
     box-shadow: 0 3px 6px -2px black;
+    padding: 0;
   }
 
   img.right {
@@ -35,7 +36,7 @@ main {
   margin-bottom: 2em;
 
   h3 {
-    margin: 20px 0 0 0;
+    padding-top: 15px;
     border-bottom: 1px solid black;
     border-width: 100%;
   }
@@ -56,7 +57,7 @@ main {
 
     h2 {
       text-align: center;
-      margin-bottom: auto;
+      margin-bottom: 1em;
     }
 
     img {
@@ -68,7 +69,6 @@ main {
 
   .project {
     width: 100%;
-    margin-top: 1em;
     margin-bottom: 0;
   }
 }
